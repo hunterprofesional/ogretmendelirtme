@@ -3,7 +3,7 @@ export const acts=[
  ['Islık','whistle',1.15,12,17,'Fiyüüt!'],['Konuş','talk',1.35,14,9,'Psst!'],['Küfür','swear',1.6,23,32,'Hassiktir!'],
  ['Uçak fırlat','plane',1.75,26,28,'Uç bakalım!'],['Kalem','pen',.8,8,6,'Çıt çıt!'],['Kâğıt at','ball',1.1,13,13,'Hop!'],
  ['Sakız','gum',.95,10,10,'Pat!'],['Sıra vur','knock',1.45,19,23,'Tak tak!'],['Sandalye','chair',1.35,17,20,'Gıııc!'],
- ['Kopya çek','eye',1.15,20,4,'Şuna bir bakayım…'],['Kıkırda','laugh',2.5,0,25,'Puhaha!'],['Ritim tut','knock',1.24,18,26,'Tak tak tak tak!']
+ ['Kopya çek','eye',1.15,20,4,'Şuna bir bakayım…'],['Kıkırda','laugh',2.5,0,25,'Puhaha!'],['31 cek','knock',1.24,18,26,'Tak tak tak tak!']
 ]
 export const swears=['Hassiktir!','Ananı avradını sikeyim!','Hay amına koyayım!','Ananı bacını sikeyim!','Sikeyim böyle işi!','Siktir lan!']
 export const moves=[0,1,2,11,3]
